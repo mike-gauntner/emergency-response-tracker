@@ -1,0 +1,32 @@
+[
+  {
+    "id": "INC-001",
+    "time": "2024-01-01T09:00:00.000Z",
+    "location": "Main Hospital - Emergency Department",
+    "resource": "RES-001",
+    "type": "BLS",
+    "status": "Dispatched",
+    "statusUpdatedAt": "2024-01-01T09:00:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Dispatched",
+        "changedAt": "2024-01-01T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "INC-002",
+    "time": "2024-01-01T10:30:00.000Z",
+    "location": "Downtown Station",
+    "resource": "TEAM-ALPHA",
+    "type": "ALS",
+    "status": "Available",
+    "statusUpdatedAt": "2024-01-01T10:30:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Available",
+        "changedAt": "2024-01-01T10:30:00.000Z"
+      }
+    ]
+  }
+]
